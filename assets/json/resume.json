@@ -68,9 +68,7 @@
       "startDate": "2024-02",
       "endDate": "2024-06",
       "summary": "Go, Docker, Kubernetes",
-      "highlights": [
-        "Delivered Kubernetes course on cluster setup, load-balanced inference service deployment, and custom scheduler."
-      ]
+      "highlights": ["Delivered Kubernetes course on cluster setup, load-balanced inference service deployment, and custom scheduler."]
     },
     {
       "name": "Operating Systems Course",
@@ -78,9 +76,7 @@
       "startDate": "2022-09",
       "endDate": "2024-01",
       "summary": "C++, Operating Systems, NachOS",
-      "highlights": [
-        "Supported students in implementing system calls, memory management, CPU scheduling, and file systems"
-      ]
+      "highlights": ["Supported students in implementing system calls, memory management, CPU scheduling, and file systems"]
     },
     {
       "name": "Smart Workstation",
@@ -122,40 +118,25 @@
       "name": "Programming Language",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "C/C++",
-        "Python",
-        "Go"
-      ]
+      "keywords": ["C/C++", "Python", "Go"]
     },
     {
       "name": "Prallel Programming",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "MPI",
-        "Pthread",
-        "CUDA"
-      ]
+      "keywords": ["MPI", "Pthread", "CUDA"]
     },
     {
       "name": "Container Orchestration",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Docker",
-        "Kubernetes"
-      ]
+      "keywords": ["Docker", "Kubernetes"]
     },
     {
       "name": "Profiling Tools",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Intel VTune",
-        "Nsight System",
-        "Nsight Compute"
-      ]
+      "keywords": ["Intel VTune", "Nsight System", "Nsight Compute"]
     }
   ],
   "languages": [
